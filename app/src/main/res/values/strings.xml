@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Belajar Data Store</string>
+
+    <string name="dark_mode">Dark Mode</string>
+    <string name="edit_student">Edit Mahasantri</string>
+    <string name="name">Name</string>
+    <string name="age">Age</string>
+    <string name="email">Email</string>
+    <string name="dummy_name">Bang Jayy</string>
+    <string name="dummy_age">40</string>
+    <string name="dummy_email">bangjay@example.com</string>
+    <string name="title_home">Data Mahasantri</string>
+    <string name="title_edit_student">Edit Mahasantri</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+</resources>
